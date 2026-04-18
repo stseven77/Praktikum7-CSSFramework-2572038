@@ -1,0 +1,265 @@
+<!--2572038 - Steven Evan Winardi-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECommerce - 2572038</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.
+css" rel="stylesheet" integrity="sha384-
+sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle
+.min.js" integrity="sha384-
+FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-size: 0.9rem;
+        }
+
+        .area-utama {
+            background-image: linear-gradient(135deg, #7F7FD5 0%, #86A8E7 50%, #91EAE4 100%);
+            padding: 110px 0;
+            color: white;
+            width: 100%;
+        }
+
+        #img-hero-laptop {
+            font-size: 125px;
+        }
+
+        .card:hover {
+            box-shadow: 0.5rem 1rem rgba(0, 0, 0, .15);
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .harga-posisi-bawah {
+            margin-top: auto;
+        }
+
+        .ikon-produk-header {
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            height: 100%; 
+            font-size: 4rem;
+        }
+
+        .banner-promo {
+            min-height: 300px;
+        }
+
+</style>
+
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+        <div class="container justify-content-between d-flex">
+            <div class="align-items-center d-flex">
+                <a class="navbar-brand fw-bold fs-4 me-5" href="#">💻TechStore</a>
+                <div class="d-none d-lg-block">
+                    <ul class="navbar-nav d-flex flex-row gap-4 mb-0 list-unstyled">
+                        <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link text-white-50" href="#">Products</a></li>
+                        <li class="nav-item"><a class="nav-link text-white-50" href="#">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link text-white-50" href="#">About</a></li>
+                    </ul>
+                </div>
+            </div>
+            <button class="btn btn-outline-info rounded-2 px-2" type="button">🔔Enable Notifications</button>
+        </div>
+    </nav>
+
+    <header class="area-utama d-flex align-items-center">
+        <div class="container ms-5">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <span class="badge bg-white text-dark mb-3 px-3 py-2 rounded-1 fw-bold">New Arrivals 2025</span>
+                    <h1 class="display-3 fw-bold mb-0">Upgrade Your Tech.</h1>
+                    <h1 class="display- display-4 fw-bold">Upgrade Your Life.</h1>
+                    <p class="lead text-white opacity-75 mt-3 mb-4">The latest gadgets, best prices, and free delivery on all orders above Rp 500.000.</p>
+                    <div class="d-flex gap-3 mt-5">
+                        <button class="btn btn-light btn-lg px-4 fw-bold shadow-sm">Shop Now</button>
+                        <button class="btn btn-outline-light btn-lg px-4">Learn More</button>
+                    </div>
+                </div>
+                <div class="col-md-5 d-none d-md-block text-center">
+                    <div id="img-hero-laptop">💻</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        
+<section class="mb-5">
+    <h5 class="fw-bold mb-3">Promo Terbaru</h5>
+    
+    <div id="sliderPromo" class="carousel slide" data-bs-ride="carousel">
+        
+        <div class="carousel-inner text-center p-5 rounded-3 shadow-sm bg-warning banner-promo">
+            
+            <div class="carousel-item active p-5">
+                <div class="display-4 mb-3">🎧</div> <h5 class="text-dark">Aksesoris — Flash Sale Tiap Jumat</h5>
+                <p class="small text-muted">Headset, mouse, keyboard — semua serba murah!</p>
+            </div>
+
+            <div class="carousel-item p-5">
+                <div class="display-4 mb-3">📱</div>
+                <h5 class="text-dark">Hp Terbaru 2026 — Diskon 10%</h5>
+                <p class="small text-muted">Ganti HP lamamu dengan seri terbaru bulan ini.</p>
+            </div>
+        </div>
+
+        <div class="carousel-indicators position-relative mt-3">
+            <button type="button" data-bs-target="#sliderPromo" data-bs-slide-to="0" class="active bg-dark" style="width: 30px; height: 3px;"></button>
+            <button type="button" data-bs-target="#sliderPromo" data-bs-slide-to="1" class="bg-dark opacity-25" style="width: 30px; height: 3px;"></button>
+            <button type="button" data-bs-target="#sliderPromo" data-bs-slide-to="2" class="bg-dark opacity-25" style="width: 30px; height: 3px;"></button>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#sliderPromo" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon opacity-50" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#sliderPromo" data-bs-slide="next">
+            <span class="carousel-control-next-icon opacity-50" aria-hidden="true"></span>
+        </button>
+    </div>
+</section>
+
+        <section class="mb-5 py-4">
+    <h4 class="fw-bold mb-4">Produk</h4>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm rounded-2 overflow-hidden">
+                <div class="bg-primary text-white d-flex justify-content-center align-items-center py-5 fs-1">💻</div>
+                <div class="card-body d-flex flex-column p-4">
+                    <span class="badge bg-danger mb-2 align-self-start fw-bold">Best Seller</span>
+                    <h6 class="fw-bold mb-1">UltraBook Pro 14"</h6>
+                    <p class="text-muted small mb-3">Intel Core i7, 16GB RAM, 512GB SSD, layar OLED 2K. Tipis, ringan, bertenaga.</p>
+                    
+                    <div class="mt-auto">
+                        <h5 class="fw-bold mb-3">Rp 12.500.000</h5>
+                        <button class="btn btn-primary w-100 py-2" onclick="showToast()">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm rounded-2 overflow-hidden">
+                <div class="bg-success text-white d-flex justify-content-center align-items-center py-5 fs-1">📱</div>
+                <div class="card-body d-flex flex-column p-4">
+                    <span class="badge bg-info text-dark mb-2 align-self-start fw-bold">New</span>
+                    <h6 class="fw-bold mb-1">NexPhone X5</h6>
+                    <p class="text-muted small mb-3">Layar AMOLED 6.7", kamera 200MP, baterai 6000mAh, 5G. Fotografi level profesional.</p>
+                    
+                    <div class="mt-auto">
+                        <h5 class="fw-bold mb-3">Rp 7.200.000</h5>
+                        <button class="btn btn-success w-100 py-2" onclick="showToast()">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm rounded-2 overflow-hidden">
+                <div class="bg-warning text-white d-flex justify-content-center align-items-center py-5 fs-1">🎧</div>
+                <div class="card-body d-flex flex-column p-4">
+                    <span class="badge bg-success text-white mb-2 align-self-start fw-bold">Sale -30%</span>
+                    <h6 class="fw-bold mb-1">SoundMax Pro ANC</h6>
+                    <p class="text-muted small mb-3">Noise cancelling aktif, 40 jam baterai, audio Hi-Res, koneksi multipoint hingga 3 perangkat.</p>
+                    
+                    <div class="mt-auto">
+                        <h5 class="fw-bold mb-3">Rp 1.400.000 <small class="text-muted text-decoration-line-through fw-normal ms-2">Rp 2.000.000</small></h5>
+                        <button class="btn btn-warning w-100 py-2 text-white" onclick="showToast()">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        <section class="mb-5 py-4">
+            <h4 class="fw-bold mb-4">FAQ</h4>
+            <div class="accordion accordion-flush shadow-sm rounded border overflow-hidden" id="accordionStore">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button fw-bold text-primary py-2 px-3" style="font-size: 0.8rem; background-color: #f1f8ff;" type="button" data-bs-toggle="collapse" data-bs-target="#ans1">
+                            Berapa lama estimasi pengiriman?
+                        </button>
+                    </h2>
+                    <div id="ans1" class="accordion-collapse collapse show" data-bs-parent="#accordionStore">
+                        <div class="accordion-body text-muted small py-2 px-3" style="font-size: 0.75rem;">
+                            Pengiriman dalam kota memakan waktu 1-2 hari kerja. Pengiriman luar kota 3-5 hari kerja tergantung lokasi. Kami menggunakan kurir terpercaya seperti JNE, J&T, dan SiCepat.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item border-top">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold text-primary py-2 px-3" style="font-size: 0.8rem; background-color: #f1f8ff;" type="button" data-bs-toggle="collapse" data-bs-target="#ans2">
+                            Apakah produk yang dijual bergaransi resmi?
+                        </button>
+                    </h2>
+                    <div id="ans2" class="accordion-collapse collapse" data-bs-parent="#accordionStore">
+                        <div class="accordion-body text-muted small py-2 px-3" style="font-size: 0.75rem;">
+                            Ya! Semua produk kami memiliki garansi resmi dari distributor. Laptop dan smartphone mendapatkan garansi 1 tahun, sementara aksesoris 6 bulan.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item border-top">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold text-primary py-2 px-3" style="font-size: 0.8rem; background-color: #f1f8ff;" type="button" data-bs-toggle="collapse" data-bs-target="#ans3">
+                            Bagaimana cara melakukan retur produk?
+                        </button>
+                    </h2>
+                    <div id="ans3" class="accordion-collapse collapse" data-bs-parent="#accordionStore">
+                        <div class="accordion-body text-muted small py-2 px-3" style="font-size: 0.75rem;">
+                            Retur dapat dilakukan dalam 7 hari setelah produk diterima, selama produk masih dalam kondisi asli dan belum digunakan. Hubungi customer service kami melalui email atau WhatsApp.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white p-4 shadow-sm rounded-4 mb-5 border-light">
+            <h6 class="fw-bold mb-3 text-dark">About TechStore</h6>
+            <p class="text-muted mb-2 small">TechStore adalah toko gadget online terpercaya yang menyediakan produk elektronik berkualitas dengan harga kompetitif. Berdiri sejak 2019, kami telah melayani lebih dari 50.000 pelanggan di seluruh Indonesia.</p>
+            <p class="text-dark mb-0 small">2572038 - Steven Evan Winardi</p>
+        </section>
+
+    </main>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1100;">
+        <div id="notifToast" class="toast text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body fw-bold">Berhasil ditambahkan ke keranjang!</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function showToast() {
+            const toastEl = document.getElementById('cartToast'); 
+            const toast = new bootstrap.Toast(toastEl);
+            toast.show();
+        } 
+    </script>
+    <footer class="bg-black text-white p-4 m-0 text-center">
+        &copy;TechStore | 2572038 - Steven Evan Winardi
+    </footer>
+</body>
+
+</html>
